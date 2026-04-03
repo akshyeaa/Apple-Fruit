@@ -170,12 +170,12 @@ export default function Page() {
       createParallaxScrub(trans4Ref, pct(70), pct(80), 80);
 
       // Furry Subsections
-      createParallaxScrub(furry1Ref, pct(80), pct(90), 100);
-      createParallaxScrub(furry2Ref, pct(90), pct(100), 80);
-      createParallaxScrub(furry3Ref, pct(100), pct(110), 100);
+      createParallaxScrub(furry1Ref, pct(80), pct(85), 100);
+      createParallaxScrub(furry2Ref, pct(85), pct(97), 80);
+      // createParallaxScrub(furry3Ref, pct(100), pct(110), 100);
 
       // Essence Subsections
-      createParallaxScrub(essence1Ref, pct(110), pct(116), 80);
+      // createParallaxScrub(essence1Ref, pct(110), pct(116), 80);
       
       // Final CTA - Stays visible at the very end
       if (essence2Ref.current) {
