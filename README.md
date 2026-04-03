@@ -24,3 +24,6 @@ cd apple_fruitt
 npm install
 npm run dev
 ```
+
+## Deployed Link
+https://apple-fruit.vercel.app/
